@@ -5,7 +5,7 @@ group: Perl
 sorts: 1
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: "content description"
+description: Pengenalan bahasa pemrograman Perl, karakteristik, kegunaan, dan contoh penerapannya.
 ---
 
 ## General
