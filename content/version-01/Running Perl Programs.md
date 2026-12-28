@@ -24,7 +24,16 @@ Setelahnya, program dijalankan secara langsung dengan mengetikkan:
 Untuk sistem operasi lain seperti Windows, cara menjalankannya daapt disesuaikan dengan petunjuk pada dokumentasi Perl. 
 
 ## Attribute
-
+| Attribute	| Description |
+| --- | --- |
+| Perl Interpreter |	Program yang digunakan untuk menjalankan script Perl |
+| Command Line |	Antarmuka untuk menjalankan perintah melalui teks |
+| Terminal |	Aplikasi untuk mengakses command line |
+| Shebang |	Baris pertama script yang menunjukkan interpreter |
+| perl |	Perintah untuk menjalankan file Perl |
+| chmod 755 |	Memberikan izin akses dan eksekusi pada file |
+| ./script.pl |	Menjalankan script secara langsung pada sistem Unix |
+| .pl |	Ekstensi file yang umum digunakan untuk program Perl |
 
 ## Example
 
@@ -114,19 +123,26 @@ Output:
 > 5  
 
 ## Security and Privacy
-
+Penggunaan `use strict` dan `use warnings` membantu mendeteksi kesalahan dalam program. Selain itu, pemberian izin melalui `chmod 755` mengatur hak akses file agar script dapat dijalankan sesuai ozon yang diberikan.
 
 
 ## Technical Summary
-
+Program Perl dapat dijalankan melalui command line atau terminal menggunakan perintah `perl nama_file.p1`. Pada sistem Unix, script juga dapat dijalankan secara langsung dengan menambahkan *shebang* dan memberikan izin eksekusi menggunakan `chmod`. Program Perl dapat berisi berbagai instruksi, seperti variabel, operasi matematika, kondisi, dan perulangan.
 
 
 ## Spesifications
-
+- Bahasa pemrograman: Perl
+- Ekstensi file: `.p`
+- Interpreter: Perl
+- Perintah eksekusi: `perl nama_file.p1`
+- Shebang: `#!/usr/bin/env perl`
+- Izin eksekusi: `chmod 755 script.pl`
+- Eksekusi langsung: `./script.pl`
+- Sistem operasi: Unix, Linux, macOS, dan Windows
 
 
 ## Compability
-
+Program Perl dapat dijalankan pada Windows, macOS, dan Linux selama interpreter Perl telah tersedia. Penggunaan *shebang* dan perintah `chmod` umunya berlaku pada sistem baris Unix, sedangkan Windows memiliki cara eksekusi yang disesuaikan dengan lingkungannya. 
 
 
 ## Reference
