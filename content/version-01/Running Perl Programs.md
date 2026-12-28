@@ -5,11 +5,23 @@ group: Perl
 sorts: 2
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: "content description"
+description: Membahas cara menjalankan program Perl melalui command line atau terminal pada berbagai sistem operasi. 
 ---
 
 ## General
+Program Perl dapat dijalankan melalui command line atau terminal dengan perintah:
+> perl progname.pl
 
+Tambahkan baris berikut pada bagian atas file program:
+> #!/usr/bin/env perl
+
+Baris tersebubt disebut *shebang,* yang menunjukkan program Perl yang digunakan unttuk menjalankan script. Pada sistem Unix, file juga perlu diberikan izin eksekusi menggunakan perintah:
+> chmod 755 script.pl
+
+Setelahnya, program dijalankan secara langsung dengan mengetikkan: 
+> ./script.pl
+
+Untuk sistem operasi lain seperti Windows, cara menjalankannya daapt disesuaikan dengan petunjuk pada dokumentasi Perl. 
 
 ## Attribute
 
@@ -17,15 +29,89 @@ description: "content description"
 ## Example
 
 
-###  code snipet 1
+###  code snipet 1 - Menjalankan Program Perl Melalui Terminal
+Code: 
+> use strict;  
+> use warnings;
+> 
+> print "Hello, Perl!\n";
 
-###  code snipet 2
+Perintah: 
+> perl hello.p1
 
-###  code snipet 3
+Output:
+> Hello, Perl!
 
-###  code snipet 4
+###  code snipet 2 - Menjalankan Program dengan Variabel
+Code: 
+> use strict;  
+> use warnings;  
+> 
+> my $name = "Ren";  
+> 
+> print "Hello, $name!\n";  
 
-###  code snipet 5
+Perintah: 
+> perl name.pl
+
+Output:
+> Hello, Ren!
+
+
+###  code snipet 3 - Menjalanksn Program dengan Operasi Matematika
+Code: 
+> use strict;  
+> use warnings;  
+>   
+> my $a = 10;  
+> my $b = 5;  
+> 
+> print "Result: ", $a + $b, "\n";  
+
+Perintah:
+> perl calculate.pl
+
+Output:
+> Result: 15
+
+
+###  code snipet 4 - Menjalankan Program dengan Kondisi
+Code: 
+> use strict;  
+> use warnings;  
+> 
+> my $score = 85;  
+> 
+> if ($score >= 75) {  
+>     print "You passed!\n";  
+> } else {  
+>     print "You failed!\n";  
+> }   
+
+Perintah:
+> perl check.pl
+
+Output:
+> You passed!
+
+###  code snipet 5 - Menjalankan Program dengan Perulangan
+Code: 
+> use strict;  
+> use warnings;  
+> 
+> for my $number (1..5) {  
+>     print "$number\n";  
+> }   
+
+Perintah:
+> perl loop.pl
+
+Output:
+> 1  
+> 2  
+> 3  
+> 4  
+> 5  
 
 ## Security and Privacy
 
