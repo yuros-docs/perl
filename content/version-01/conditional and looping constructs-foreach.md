@@ -3,8 +3,8 @@ date: "2026-12-27T19:00:00+10:00"
 title: "Conditional and looping constructs - foreach"
 group: "Perl"
 sorts: 11
-terms: "perl, looping, foreach"
-owner: "istighfarini"
+terms: "scripting languange"
+owner:  istighfarini
 description: "Penjelasan mengenai penggunaan foreach untuk membaca dan mengakses setiap elemen dalam daftar."
 ---
 
