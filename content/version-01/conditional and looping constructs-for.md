@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "for"
-group: "perl"
+date: "2026-12-27T19:00:00+10:00"
+title: "Conditional and looping constructs - for"
+group: "Perl"
 sorts: 10
-terms: "programing"
-owner: istighfarini
-description: "Penjelasan mengenai penggunaan perulangan for dalam Perl"
+terms: "perl, looping, for loop"
+owner: "istighfarini"
+description: "Penjelasan mengenai penggunaan perulangan for untuk menjalankan perintah secara berulang."
 ---
 
 ## General
