@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "variable scoping"
-group: "perl"
+date: "2026-12-27T19:00:00+10:00"
+title: "Variable scoping"
+group: "Perl"
 sorts: 6
-terms: "programing"
-owner: istighfarini
-description: "Penjelasan mengenai ruang lingkup variabel dalam program Perl"
+terms: "perl, variables, variable scoping"
+owner: "istighfarini"
+description: "Penjelasan mengenai ruang lingkup variabel dan penggunaan keyword my untuk membuat variabel dengan cakupan tertentu."
 ---
 
 ## General
