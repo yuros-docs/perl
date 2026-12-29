@@ -3,8 +3,8 @@ date: "2026-12-27T19:00:00+10:00"
 title: "Conditional and looping constructs - while"
 group: "Perl"
 sorts: 9
-terms: "perl, looping, while"
-owner: "istighfarini"
+terms: "scripting languange"
+owner:  istighfarini
 description: "Penjelasan mengenai perulangan menggunakan while dan until berdasarkan kondisi tertentu."
 ---
 
