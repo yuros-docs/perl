@@ -1,13 +1,12 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "arithmetic"
-group: "perl"
+date: "2026-12-27T19:00:00+10:00"
+title: "Builtin operators and functions - Arithmetic"
+group: "Perl"
 sorts: 13
-terms: "programing"
-owner: istighfarini
-description: "Penjelasan mengenai operator aritmetika yang digunakan dalam Perl"
+terms: "scripting languange"
+owner:  istighfarini
+description: "Penjelasan mengenai empat operator aritmetika dalam Perl, yaitu penjumlahan, pengurangan, perkalian, dan pembagian."
 ---
-
 ## General
 Arithmetic merupakan kelompok operator dalam Perl yang digunakan untuk melakukan operasi perhitungan. empat operator aritmetika dasar, yaitu penjumlahan, pengurangan, perkalian, dan pembagian.
 Operator penjumlahan menggunakan tanda +, pengurangan menggunakan tanda -, perkalian menggunakan tanda *, dan pembagian menggunakan tanda /. Keempat operator tersebut digunakan untuk melakukan perhitungan terhadap nilai numerik.
@@ -23,18 +22,27 @@ Operator aritmetika merupakan bagian dari operator Perl yang umum digunakan.
 - Digunakan pada nilai numerik.
 
 ## Example
-###  code snipet 1 (operator penjumlahan)
-+
+###  code snipet 1 
++   addition
+-   subtraction
+*   multiplication
+/   division
 
-###  code snipet 2 (operator pengurangan)
--
-
-###  code snipet 3 (operator perkalian )
-*
-
-###  code snipet 4 (operator pembagian)
-/
-
+###  code snipet 2 
++   addition
+-   subtraction
+*   multiplication
+/   division
+###  code snipet 3 
++   addition
+-   subtraction
+*   multiplication
+/   division
+###  code snipet 4 
++   addition
+-   subtraction
+*   multiplication
+/   division
 ###  code snipet 5 (penggunaan operator aritmetika)
 my $answer = 42;
 print $answer + $answer;
