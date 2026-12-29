@@ -3,8 +3,8 @@ date: "2026-12-27T19:00:00+10:00"
 title: "Builtin operators and functions - Numeric comparison"
 group: "Perl"
 sorts: 14
-terms: "perl, builtin operators and functions, numeric comparison"
-owner: "istighfarini"
+terms: "scripting languange"
+owner:  istighfarini
 description: "Penjelasan mengenai operator perbandingan numerik dalam Perl untuk membandingkan dua nilai angka."
 ---
 
