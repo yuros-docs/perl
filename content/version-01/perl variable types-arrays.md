@@ -3,8 +3,8 @@ date: "2026-12-27T19:00:00+10:00"
 title: "Perl variable types - Arrays"
 group: "Perl"
 sorts: 4
-terms: "perl, variables, arrays"
-owner: "istighfarini"
+terms: "scripting languange"
+owner: istighfarini
 description: "Penjelasan mengenai array sebagai variabel yang menyimpan kumpulan nilai dan cara mengakses elemennya."
 ---
 
