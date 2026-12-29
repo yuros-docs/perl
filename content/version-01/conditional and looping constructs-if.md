@@ -3,8 +3,8 @@ date: "2026-12-27T19:00:00+10:00"
 title: "Conditional and looping constructs - if"
 group: "Perl"
 sorts: 8
-terms: "perl, conditional, if statement"
-owner: "istighfarini"
+terms: "scripting languange"
+owner:  istighfarini
 description: "Penjelasan mengenai penggunaan if, elsif, else, dan unless untuk menjalankan perintah berdasarkan kondisi."
 ---
 
