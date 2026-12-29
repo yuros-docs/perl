@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "if"
-group: "perl"
+date: "2026-12-27T19:00:00+10:00"
+title: "Conditional and looping constructs - if"
+group: "Perl"
 sorts: 8
-terms: "programing"
-owner: istighfarini
-description: "Penjelasan mengenai penggunaan struktur kondisi if dalam Perl"
+terms: "perl, conditional, if statement"
+owner: "istighfarini"
+description: "Penjelasan mengenai penggunaan if, elsif, else, dan unless untuk menjalankan perintah berdasarkan kondisi."
 ---
 
 ## General
