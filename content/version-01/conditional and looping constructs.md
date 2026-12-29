@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "Conditional and Looping Constructs"
-group: "perl"
+date: "2026-12-27T19:00:00+10:00"
+title: "Conditional and looping constructs"
+group: "Perl"
 sorts: 7
-terms: "programing"
-owner: istighfarini
-description: "Pengenalan struktur kondisi dan perulangan dalam bahasa pemrograman Perl"
+terms: "perl, conditional, looping constructs"
+owner: "istighfarini"
+description: "Penjelasan mengenai struktur kondisi dan perulangan yang digunakan dalam pemrograman Perl."
 ---
 
 ## General
