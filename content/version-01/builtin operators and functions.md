@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "Builtin Operators and Functions"
-group: "perl"
+date: "2026-12-27T19:00:00+10:00"
+title: "Builtin operators and functions"
+group: "Perl"
 sorts: 12
-terms: "programing"
-owner: istighfarini
-description: "Pengenalan fungsi bawaan dan operator yang tersedia dalam Perl"
+terms: "perl, builtin functions, operators"
+owner: "istighfarini"
+description: "Penjelasan mengenai fungsi bawaan dan operator yang tersedia dalam bahasa pemrograman Perl."
 ---
 
 ## General
