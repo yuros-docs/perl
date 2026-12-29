@@ -3,8 +3,8 @@ date: "2026-12-27T19:00:00+10:00"
 title: "Basic syntax overview"
 group: "Perl"
 sorts: 1
-terms: "perl, basic syntax, programming"
-owner: "istighfarini"
+terms: "scripting languange"
+owner: istighfarini
 description: "Penjelasan mengenai dasar sintaks Perl, termasuk penulisan pernyataan, komentar, penggunaan spasi, tanda kutip, dan fungsi."
 ---
 
