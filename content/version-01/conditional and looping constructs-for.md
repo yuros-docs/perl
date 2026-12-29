@@ -3,8 +3,8 @@ date: "2026-12-27T19:00:00+10:00"
 title: "Conditional and looping constructs - for"
 group: "Perl"
 sorts: 10
-terms: "perl, looping, for loop"
-owner: "istighfarini"
+terms: "scripting languange"
+owner:  istighfarini
 description: "Penjelasan mengenai penggunaan perulangan for untuk menjalankan perintah secara berulang."
 ---
 
