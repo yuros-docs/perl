@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "numeric comparison"
-group: "perl"
+date: "2026-12-27T19:00:00+10:00"
+title: "Builtin operators and functions - Numeric comparison"
+group: "Perl"
 sorts: 14
-terms: "programing"
-owner: istighfarini
-description: "Penjelasan mengenai operator perbandingan numerik dalam Perl"
+terms: "scripting languange"
+owner:  istighfarini
+description: "Penjelasan mengenai operator perbandingan numerik dalam Perl untuk membandingkan dua nilai angka."
 ---
 
 ## General
