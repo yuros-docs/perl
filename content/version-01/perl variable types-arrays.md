@@ -9,7 +9,7 @@ description: "Penjelasan mengenai array sebagai variabel yang menyimpan kumpulan
 ---
 
 ## General
-Array merupakan jenis variabel Perl yang digunakan untuk menyimpan sekumpulan nilai dalam bentuk daftar. Array menggunakan tanda @ sebagai sigil. Setiap nilai yang terdapat di dalam array merupakan scalar, sehingga satu elemen array diakses menggunakan tanda $. Array menggunakan sistem indeks yang dimulai dari angka nol. Artinya, elemen pertama berada pada indeks 0, elemen kedua pada indeks 1, dan seterusnya. Untuk mengambil satu elemen, digunakan nama array yang diikuti indeks di dalam tanda kurung siku.
+Array merupakan jenis variabel Perl yang digunakan untuk menyimpan sekumpulan nilai dalam bentuk daftar. Array menggunakan tanda @ sebagai sigil. Setiap nilai yang terdapat di dalam array merupakan scalar, sehingga satu elemen array diakses menggunakan tanda ```$```. Array menggunakan sistem indeks yang dimulai dari angka nol. Artinya, elemen pertama berada pada indeks 0, elemen kedua pada indeks 1, dan seterusnya. Untuk mengambil satu elemen, digunakan nama array yang diikuti indeks di dalam tanda kurung siku.
 Perl menyediakan variabel khusus $#array untuk mengetahui indeks elemen terakhir dalam array. Apabila ingin mengetahui jumlah elemen, nama array dapat digunakan dalam konteks scalar. Perl juga memungkinkan pengambilan beberapa elemen sekaligus melalui array slice. Penggunaan @ pada array slice menunjukkan bahwa hasil yang diambil terdiri dari beberapa nilai. Array dapat diolah menggunakan fungsi sort untuk mengurutkan nilai dan reverse untuk membalik urutannya. Selain itu, Perl memiliki array khusus, yaitu @ARGV yang menyimpan argumen baris perintah untuk skrip dan @_ yang menyimpan argumen yang diberikan kepada subrutin.
 
 ## Attribute
