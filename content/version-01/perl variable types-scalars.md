@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "scalar"
-group: "perl"
+date: "2026-12-27T19:00:00+10:00"
+title: "Perl variable types - Scalars"
+group: "Perl"
 sorts: 3
-terms: "programing"
-owner: istighfarini
-description: "Penjelasan mengenai variabel scalar dan penggunaannya dalam Perl"
+terms: "perl, variables, scalars"
+owner: "istighfarini"
+description: "Penjelasan mengenai scalar sebagai variabel yang menyimpan satu nilai berupa teks maupun angka."
 ---
 
 ## General
