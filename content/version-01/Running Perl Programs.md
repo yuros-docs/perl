@@ -5,7 +5,7 @@ group: Perl
 sorts: 2
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: Membahas cara menjalankan program Perl melalui command line atau terminal pada berbagai sistem operasi. 
+description: "Membahas cara menjalankan program Perl melalui command line atau terminal pada berbagai sistem operasi."
 ---
 
 ## General
