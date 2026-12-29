@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "foreach"
-group: "perl"
+date: "2026-12-27T19:00:00+10:00"
+title: "Conditional and looping constructs - foreach"
+group: "Perl"
 sorts: 11
-terms: "programing"
-owner: istighfarini
-description: "Penjelasan mengenai penggunaan foreach untuk membaca daftar nilai dalam Perl"
+terms: "perl, looping, foreach"
+owner: "istighfarini"
+description: "Penjelasan mengenai penggunaan foreach untuk membaca dan mengakses setiap elemen dalam daftar."
 ---
 
 ## General
