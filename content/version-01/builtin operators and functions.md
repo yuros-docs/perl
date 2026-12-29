@@ -3,8 +3,8 @@ date: "2026-12-27T19:00:00+10:00"
 title: "Builtin operators and functions"
 group: "Perl"
 sorts: 12
-terms: "perl, builtin functions, operators"
-owner: "istighfarini"
+terms: "scripting languange"
+owner:  istighfarini
 description: "Penjelasan mengenai fungsi bawaan dan operator yang tersedia dalam bahasa pemrograman Perl."
 ---
 
