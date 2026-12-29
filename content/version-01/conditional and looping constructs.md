@@ -3,8 +3,8 @@ date: "2026-12-27T19:00:00+10:00"
 title: "Conditional and looping constructs"
 group: "Perl"
 sorts: 7
-terms: "perl, conditional, looping constructs"
-owner: "istighfarini"
+terms: "scripting languange"
+owner: istighfarini
 description: "Penjelasan mengenai struktur kondisi dan perulangan yang digunakan dalam pemrograman Perl."
 ---
 
