@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "perl variable types"
-group: "perl"
+date: "2026-12-27T19:00:00+10:00"
+title: "Perl variable types"
+group: "Perl"
 sorts: 2
-terms: "programing"
-owner: istighfarini
-description: "Pengenalan jenis variabel dalam bahasa pemrograman Perl"
+terms: "perl, variables, variable types"
+owner: "istighfarini"
+description: "Penjelasan mengenai jenis variabel dalam Perl dan penggunaan simbol khusus atau sigil."
 ---
 
 ## General
