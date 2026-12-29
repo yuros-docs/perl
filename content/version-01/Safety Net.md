@@ -5,7 +5,7 @@ group: Perl
 sorts: 3
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: "content description"
+description: "Penjelasan mengenai penggunaan `strict` dan `warnings` untuk membantu mendeteksi kesalahan serta meningkatkan ketelitian penulisan program Perl."
 ---
 
 ## General
@@ -23,7 +23,13 @@ Pada Perl versi 5.35 atau lebih baru, kedua fitur tersebut dapat diaktifkan seka
 Selain mengaktifkan `strict` dan `warnings`, deklarasi tersebut juga mengaktifkan fitur baru dalam Perl. 
 
 ## Attribute
-
+| Attribute |	Description |
+| use strict |	Membatasi penggunaan sintaks tertentu agar penulisan kode lebih teratur dan mengurangi kesalahan |
+| use warnings |	Menampilkan peringatan ketika ditemukan potensi kesalahan dalam program |
+| use v5.35 |	Mengaktifkan fitur Perl versi 5.35 sekaligus mengaktifkan strict dan warnings |
+| Shebang	| Menunjukkan interpreter yang digunakan untuk menjalankan program Perl |
+| my |	Mendeklarasikan variabel dengan cakupan lokal |
+| Error Detection |	Membantu menemukan kesalahan dalam penulisan kode |
 
 ## Example
 
@@ -95,19 +101,25 @@ Output:
 > Passed
 
 ## Security and Privacy
-
+Penggunaan `use strict` dan `use warnings` membantu meningkatkan ketelitian kode dengan mendeteksi kesalahan dan memberikan peringatan. Namun, keduanya bukan fitur keamanan yang secara langsung melindungi program dari serangan atau kebocoran data. 
 
 
 ## Technical Summary
-
+`use strict` dan `use warnings` merupakan fitur Perl yang membantu mengurangi kesalahan dalam penulisan program. `strict` membatasi penggunaan sintaks tertentu, sedangkan `warnings` memberikan peringatan ketika ditemukan potensi masalah. Keduanya dapat digunakan bersama atau diaktifkan melalui `use v5.35` pada versi Perl yang mendukungnya.
 
 
 ## Spesifications
-
+- Bahasa pemrograman:	Perl
+- Error checking:	`use strict`
+- Warning system:	`use warnings`
+- Deklarasi variabel:	`my`
+- Versi Perl:	5.35 atau lebih baru untuk `use v5.35`
+- Interpreter:	Perl
+- Shebang:	`#!/usr/bin/perl`
 
 
 ## Compability
-
+`use strict` dan `use warnings` dapat digunakan pada berbagai versi Perl 5. Sementara itu, `use v5.35` memerlukan Perl versi 5.35 atau lebih baru. Program dapat dijalankan pada sistem operasi yang mendukung interpreter Perl.
 
 
 ## Reference
