@@ -46,7 +46,7 @@ print $answer / 2;
 Dokumentasi sumber tidak membahas keamanan dan privasi secara khusus pada materi operator aritmetika.
 
 ## Technical Summary
-Operator aritmetika merupakan operator yang digunakan untuk melakukan perhitungan numerik dalam Perl. Dokumentasi memperkenalkan empat operator dasar, yaitu +, -, *, dan /.
+Operator aritmetika merupakan operator yang digunakan untuk melakukan perhitungan numerik dalam Perl, dokumentasi memperkenalkan empat operator dasar, yaitu +, -, *, dan /.
 
 ## Spesifications
 +: penjumlahan (menambah dua nilai angka).
