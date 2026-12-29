@@ -3,8 +3,8 @@ date: "2026-12-27T19:00:00+10:00"
 title: "Builtin operators and functions - Arithmetic"
 group: "Perl"
 sorts: 13
-terms: "perl, builtin operators and functions, arithmetic"
-owner: "istighfarini"
+terms: "scripting languange"
+owner:  istighfarini
 description: "Penjelasan mengenai empat operator aritmetika dalam Perl, yaitu penjumlahan, pengurangan, perkalian, dan pembagian."
 ---
 ## General
