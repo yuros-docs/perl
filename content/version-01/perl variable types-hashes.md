@@ -3,8 +3,8 @@ date: "2026-12-27T19:00:00+10:00"
 title: "Perl variable types - Hashes"
 group: "Perl"
 sorts: 5
-terms: "perl, variables, hashes"
-owner: "istighfarini"
+terms: "scripting languange"
+owner: istighfarini
 description: "Penjelasan mengenai hash sebagai variabel yang menyimpan pasangan key dan value dalam Perl."
 ---
 
