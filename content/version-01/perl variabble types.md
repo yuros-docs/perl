@@ -3,8 +3,8 @@ date: "2026-12-27T19:00:00+10:00"
 title: "Perl variable types"
 group: "Perl"
 sorts: 2
-terms: "perl, variables, variable types"
-owner: "istighfarini"
+terms: "scripting languange"
+owner: istighfarini
 description: "Penjelasan mengenai jenis variabel dalam Perl dan penggunaan simbol khusus atau sigil."
 ---
 
