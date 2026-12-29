@@ -23,18 +23,27 @@ Operator aritmetika merupakan bagian dari operator Perl yang umum digunakan.
 - Digunakan pada nilai numerik.
 
 ## Example
-###  code snipet 1 (operator penjumlahan)
-+
+###  code snipet 1 
++   addition
+-   subtraction
+*   multiplication
+/   division
 
-###  code snipet 2 (operator pengurangan)
--
-
-###  code snipet 3 (operator perkalian )
-*
-
-###  code snipet 4 (operator pembagian)
-/
-
+###  code snipet 2 
++   addition
+-   subtraction
+*   multiplication
+/   division
+###  code snipet 3 
++   addition
+-   subtraction
+*   multiplication
+/   division
+###  code snipet 4 
++   addition
+-   subtraction
+*   multiplication
+/   division
 ###  code snipet 5 (penggunaan operator aritmetika)
 my $answer = 42;
 print $answer + $answer;
