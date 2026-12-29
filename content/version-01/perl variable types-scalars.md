@@ -3,8 +3,8 @@ date: "2026-12-27T19:00:00+10:00"
 title: "Perl variable types - Scalars"
 group: "Perl"
 sorts: 3
-terms: "perl, variables, scalars"
-owner: "istighfarini"
+terms: "scripting languange"
+owner: istighfarini
 description: "Penjelasan mengenai scalar sebagai variabel yang menyimpan satu nilai berupa teks maupun angka."
 ---
 
