@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "while"
-group: "perl"
+date: "2026-12-27T19:00:00+10:00"
+title: "Conditional and looping constructs - while"
+group: "Perl"
 sorts: 9
-terms: "programing"
-owner: istighfarini
-description: "Penjelasan mengenai penggunaan perulangan while dalam Perl"
+terms: "perl, looping, while"
+owner: "istighfarini"
+description: "Penjelasan mengenai perulangan menggunakan while dan until berdasarkan kondisi tertentu."
 ---
 
 ## General
