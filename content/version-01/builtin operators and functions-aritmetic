@@ -1,0 +1,61 @@
+---
+date: 2026-12-24T09:00:00+07:00
+title: "arithmetic"
+group: "perl"
+sorts: 13
+terms: "programing"
+owner: istighfarini
+description: "Penjelasan mengenai operator aritmetika yang digunakan dalam Perl"
+---
+
+## General
+Arithmetic merupakan kelompok operator dalam Perl yang digunakan untuk melakukan operasi perhitungan. empat operator aritmetika dasar, yaitu penjumlahan, pengurangan, perkalian, dan pembagian.
+Operator penjumlahan menggunakan tanda +, pengurangan menggunakan tanda -, perkalian menggunakan tanda *, dan pembagian menggunakan tanda /. Keempat operator tersebut digunakan untuk melakukan perhitungan terhadap nilai numerik.
+Operator aritmetika merupakan bagian dari operator Perl yang umum digunakan.
+
+## Attribute
+- Digunakan untuk melakukan operasi hitung.
+- Termasuk dalam kelompok operator Perl.
+- + digunakan untuk penjumlahan.
+- - digunakan untuk pengurangan.
+- * digunakan untuk perkalian.
+- / digunakan untuk pembagian.
+- Digunakan pada nilai numerik.
+
+## Example
+###  code snipet 1 (operator penjumlahan)
++
+
+###  code snipet 2 (operator pengurangan)
+-
+
+###  code snipet 3 (operator perkalian )
+*
+
+###  code snipet 4 (operator pembagian)
+/
+
+###  code snipet 5 (penggunaan operator aritmetika)
+my $answer = 42;
+print $answer + $answer;
+print $answer - 10;
+print $answer * 2;
+print $answer / 2;
+
+## Security and Privacy
+Dokumentasi sumber tidak membahas keamanan dan privasi secara khusus pada materi operator aritmetika.
+
+## Technical Summary
+Operator aritmetika merupakan operator yang digunakan untuk melakukan perhitungan numerik dalam Perl. Dokumentasi memperkenalkan empat operator dasar, yaitu +, -, *, dan /.
+
+## Spesifications
++: penjumlahan (menambah dua nilai angka).
+-: pengurangan (mengurangi nilai kiri dengan nilai kanan).
+*: perkalian (mengalikan dua nilai angka).
+/: pembagian (membagi nilai kiri dengan nilai kanan).
+
+## Compability
+Dokumentasi sumber tidak memberikan informasi khusus mengenai kompatibilitas versi Perl pada materi ini.
+
+## Reference
+Perl Documentation. (n.d.). perlintro – A brief introduction and overview of Perl. https://perldoc.perl.org/perlintro
