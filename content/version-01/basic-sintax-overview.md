@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "basic syntax overview"
-group: "perl"
+date: "2026-12-27T19:00:00+10:00"
+title: "Basic syntax overview"
+group: "Perl"
 sorts: 1
-terms: "programing"
-owner: istighfarini
-description: "Aturan dasar penulisan script, statement, comment, whitespace, string, numbers, dan parentheses di Perl."
+terms: "perl, basic syntax, programming"
+owner: "istighfarini"
+description: "Penjelasan mengenai dasar sintaks Perl, termasuk penulisan pernyataan, komentar, penggunaan spasi, tanda kutip, dan fungsi."
 ---
 
 ## General
