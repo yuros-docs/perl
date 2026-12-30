@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "boolean logic"
 group: "Perl"
 sorts: 2
-terms: "programing"
+terms: "scripting language"
 owner: Ainun Naila Nafhat 
 description: "code code pada pembahasan ini diguunkan untuk menjalankan sistem dengan syarat"
 ---
