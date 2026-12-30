@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "String"
 group: "Perl"
 sorts: 1
-terms: "programing"
+terms: "scripting language"
 owner: Ainun Naila Nafhat 
 description: "string digunakan variabel teks*
 ---
