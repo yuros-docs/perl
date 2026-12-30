@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-30T13:41:40+07:00.
 title: Running Perl Programs
 group: Perl
 sorts: 2
@@ -40,6 +40,7 @@ Untuk sistem operasi lain seperti Windows, cara menjalankannya daapt disesuaikan
 
 ###  code snipet 1 - Menjalankan Program Perl Melalui Terminal
 Code: 
+```
 > use strict;  
 > use warnings;
 > 
@@ -47,12 +48,13 @@ Code:
 
 Perintah: 
 > perl hello.p1
-
+```
 Output:
 > Hello, Perl!
 
 ###  code snipet 2 - Menjalankan Program dengan Variabel
 Code: 
+```
 > use strict;  
 > use warnings;  
 > 
@@ -62,13 +64,14 @@ Code:
 
 Perintah: 
 > perl name.pl
-
+```
 Output:
 > Hello, Ren!
 
 
 ###  code snipet 3 - Menjalanksn Program dengan Operasi Matematika
 Code: 
+```
 > use strict;  
 > use warnings;  
 >   
@@ -79,13 +82,14 @@ Code:
 
 Perintah:
 > perl calculate.pl
-
+```
 Output:
 > Result: 15
 
 
 ###  code snipet 4 - Menjalankan Program dengan Kondisi
 Code: 
+```
 > use strict;  
 > use warnings;  
 > 
@@ -99,12 +103,13 @@ Code:
 
 Perintah:
 > perl check.pl
-
+```
 Output:
 > You passed!
 
 ###  code snipet 5 - Menjalankan Program dengan Perulangan
 Code: 
+```
 > use strict;  
 > use warnings;  
 > 
@@ -114,7 +119,7 @@ Code:
 
 Perintah:
 > perl loop.pl
-
+```
 Output:
 > 1  
 > 2  
@@ -142,7 +147,11 @@ Program Perl dapat dijalankan melalui command line atau terminal menggunakan per
 
 
 ## Compability
-Program Perl dapat dijalankan pada Windows, macOS, dan Linux selama interpreter Perl telah tersedia. Penggunaan *shebang* dan perintah `chmod` umunya berlaku pada sistem baris Unix, sedangkan Windows memiliki cara eksekusi yang disesuaikan dengan lingkungannya. 
+| Aspect | Description | 
+| --- | --- |
+| Operating System | Progrgam Perl dapat dijalankan pada Windows, macOS, dan Linux selama interpreter Perl telah tersedia  |
+| Unix System | Penggunaan *shebang* dan perintah `chmod` umumnya berlaku pada sistem berbaasis Unix |
+| Windows | Ekskusi program menggunakan cara yang disesuaikan dengan lingkungan Windows |
 
 
 ## Reference
