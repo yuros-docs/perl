@@ -17,29 +17,34 @@ Modul bisa dipanggil dengan menggunakan kode use.
 ## Example
 
 ###  example 1
+```
 use List::Util qw(sum);
 print sum(3, 5, 2), "\n";    # 10
-
+```
 ###  example 2
+```
 use List::Util qw(max);
 print max(2019, 2024, 2021), "\n";    # 2024
-
+```
 ###  example 3
+```
 use Data::Dumper;
 print Dumper({ judul => "Fikih" });
-
+```
 ###  example 4
+```
 use JSON::PP qw(decode_json);
 my $data = decode_json('{"judul":"Fikih"}');
 print "$data->{judul}\n";    # Fikih
-
+```
 ###  example 5
+```
 package Perpustakaan;
 sub salam {
     print "Selamat datang\n";
 }
 1;
-
+```
 ## Security and Privacy
 Pasang modul hanya dari sumber tepercaya dan perbarui secara berkala. Hati-hati saat menampilkan data dengan Data::Dumper, karena informasi sensitif bisa ikut terlihat.
 
@@ -48,11 +53,11 @@ Contain of information about tecnical things
 
 
 ## Spesifications
-
-Contain of information about technology spesification
+tidak berlaku untuk pembahasan ini
 
 ## Compability
-Berlaku pada Perl 5. Sebagian modul CPAN memerlukan versi tertentu atau kompiler C.
+|Berlaku pada Perl 5. Sebagian modul CPAN memerlukan versi tertentu atau kompiler C|
+|---|
 
 
 ## Reference
