@@ -1,5 +1,5 @@
 ---
-date: 2026-12-30T13:31:30+07:00.
+date: 2026-12-30T09:30:00+07:00
 title: Safety Net
 group: Perl
 sorts: 3
