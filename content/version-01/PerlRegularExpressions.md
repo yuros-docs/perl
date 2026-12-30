@@ -17,26 +17,32 @@ Regular expression merupakan pola yang digunakan untuk mencari, mengganti, atau 
 ## Example
 
 ###  Example 1
+```
 my $t = "camel dan llama";
 print "Ada camel\n" if $t =~ /camel/;
+```  
 
 ###  Example 2
+```
 my $t = "camel dan llama";
 print "Diawali camel\n" if $t =~ /^camel/;
-
+```
 ###  Example 3
+```
 my $t = "camel dan llama";
 print "Ada hewan\n" if $t =~ /(owl|llama)/;
-
+```
 ###  Example 4
+```
 my $t = "camel dan llama";
 $t =~ s/dan/dengan/;
 print "$t\n";
-
+```
 ###  Example 5
+```
 my $t = "camel dan llama";
 print "$1\n" if $t =~ /^(\w+)/;
-
+```
 ## Security and Privacy
 Regex dapat mengekstrak data pribadi dari teks
 
