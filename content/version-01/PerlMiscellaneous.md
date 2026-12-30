@@ -50,7 +50,8 @@ Operator .. hanya berjalan naik. Untuk hitungan mundur, gunakan reverse.
 tidak berlaku untuk pembahasan ini
 
 ## Compability
-tidak ada compability untuk pembahasan ini
+|tidak ada compability untuk pembahasan ini|
+|---|
 
 ## Reference
 Robert, K. (n.d.). perlintro: A brief introduction and overview of Perl. Perldoc Browser. https://perldoc.perl.org/perlintro
