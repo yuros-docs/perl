@@ -19,28 +19,33 @@ Boolean logic merupakan  cara untuk  menentukan apakah suatu kondisi benar atau 
 
 
 ###  example 1
+ ```    
      my $lapar = 1;
      my $ada_nasi = 1;
      print "Makan\n" if $lapar && $ada_nasi;
-
+```
 ###  example 2
+```
      my $teh = 0;
      my $kopi = 1;
      print "Bisa minum\n" if $teh || $kopi;
-
+```
 ###  example 3
+   ```
      my $hujan = 0;
      print "Ayo pergi\n" if !$hujan;
-
+```
 ###  example 4
+```    
      my $buku = 1;
      my $pena = 1;
      print "Siap belajar\n" if $buku and $pena;
-
+```
 ###  example 5
+```
      my $libur = 0;
      print "Masuk sekolah\n" if not $libur;
-
+```
 ## Security and Privacy
 Kesalahan urutan saat memeriksa hak untuk akses bisa meloloskan pengguna yang tidak berhak. Gunakan tanda kurung agar kondisinya jelas.
 
