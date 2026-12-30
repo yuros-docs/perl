@@ -1,5 +1,5 @@
 ---
-date: 2026-12-30T13:41:40+07:00.
+date: 2026-12-30T09:40:00+07:00
 title: Running Perl Programs
 group: Perl
 sorts: 2
