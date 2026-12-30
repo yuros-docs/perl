@@ -22,26 +22,31 @@ Perl dapat menggunakan tanda kutip tunggal maupun ganda untuk menuliskan teks. P
 
 ## Example
 ###  code snipet 1 (pernyataan perl diakhiri dengan titik koma)
-print "Hello, world";
-
+ ```
+ print "Hello, world";
+```
 ###  code snipet 2 (Komentar diawali dengan simbol pagar (#) dan berlanjut hingga akhir baris)
 # This is a comment
 
 ###  code snipet 3 (Spasi kosong tidak relevan)
+```
 print
     "Hello, world"
     ;
-
+```
 ###  code snipet 4 (Tanda kutip ganda atau tanda kutip tunggal dapat digunakan di sekitar string literal)
+```
 print "Hello, world";
 print 'Hello, world'; 
-
+```
 ###  code snipet 5 (Angka tidak perlu diberi tanda kutip)
+```
 print 42;
-
+```
 ## Security and Privacy
+```
 Dokumentasi sumber tidak membahas keamanan dan privasi sebagai pembahasan khusus pada materi sintaks dasar.
-
+```
 ## Technical Summary
 Sintaks dasar Perl mengatur penulisan pernyataan, komentar, teks, angka, spasi, dan penggunaan tanda kurung. Aturan tersebut menjadi dasar dalam menyusun program Perl.
 
