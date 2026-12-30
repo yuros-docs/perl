@@ -31,7 +31,7 @@ Boolean logic merupakan  cara untuk  menentukan apakah suatu kondisi benar atau 
      print "Bisa minum\n" if $teh || $kopi;
 ```
 ###  example 3
-   ```
+```
      my $hujan = 0;
      print "Ayo pergi\n" if !$hujan;
 ```
