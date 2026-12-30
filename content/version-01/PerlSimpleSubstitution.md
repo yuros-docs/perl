@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "Simple Substitution"
 group: "Perl"
 sorts: 7
-terms: "programing"
+terms: "scripting language"
 owner: Ainun Naila Nafhat 
 description: "content description"
 ---
