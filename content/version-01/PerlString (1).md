@@ -5,7 +5,7 @@ group: "Perl"
 sorts: 1
 terms: "scripting language"
 owner: Ainun Naila Nafhat 
-description: "string digunakan variabel teks*
+description: "string digunakan variabel teks"
 ---
 
 ## General
