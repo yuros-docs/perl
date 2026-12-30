@@ -5,7 +5,7 @@ group: "Perl"
 sorts: 3
 terms: "scripting language "
 owner: Ainun Naila Nafhat 
-description: "content description"
+description: "ini berisi kode kode tambahan di bahasa perl"
 ---
 
 ## General
@@ -18,22 +18,27 @@ terdapat beberapa kode di pembahasan, yang oertaam kode = digunakan untuk mengis
 
 
 ###  Example 1
+```
 my $buku = 5;
 print "$buku\n";   
-
+```
 ###  example 2
+```
 print "Buku" . " " . "Fikih", "\n";    # Buku Fikih
-
+```
 ###  example  3
+```
 print "=" x 10, "\n";    # ==========
-
+```
 ###  example 4
+```
 print "$_ " for 1..5;    # 1 2 3 4 5
-
+```
 ###  example 5
+```
 my @huruf = ("a".."e");
 print "@huruf\n";    # a b c d e
-
+```
 ## Security and Privacy
 Batasi jumlah pengulangan atau panjang urutan yang berasal dari pengguna agar memori tidak habis
 
@@ -42,12 +47,10 @@ Operator .. hanya berjalan naik. Untuk hitungan mundur, gunakan reverse.
 
 
 ## Spesifications
-
-Contain of information about technology spesification
+tidak berlaku untuk pembahasan ini
 
 ## Compability
-
-Contain of compability of subject to another technology, using table for this kind of informtion.
+tidak ada compability untuk pembahasan ini
 
 ## Reference
 Robert, K. (n.d.). perlintro: A brief introduction and overview of Perl. Perldoc Browser. https://perldoc.perl.org/perlintro
