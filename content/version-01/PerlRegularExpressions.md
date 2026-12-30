@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "Regular Expressions"
 group: "Perl"
 sorts: 5
-terms: "programing"
+terms: "scripting language"
 owner: Ainun Naila Nafhat 
 description: "pola yang tiga fungsi utamanya mencari, mengganti atau mengambil bagian teks"
 ---
