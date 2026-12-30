@@ -17,7 +17,6 @@ Boolean logic merupakan  cara untuk  menentukan apakah suatu kondisi benar atau 
 - ! dan not = semua syarat gak terpenuhi, benar
 ## Example
 
-Conain of example of code
 
 ###  example 1
      my $lapar = 1;
