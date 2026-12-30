@@ -50,11 +50,11 @@ Regex dapat mengekstrak data pribadi dari teks
 kode utamanya //, s///, dan =~.
 
 ## Spesifications
-
-Contain of information about technology spesification
+tidak berlaku
 
 ## Compability
-Diterapkan pada string, baris file, dan masukan pengguna.
+|Diterapkan pada string, baris file, dan masukan pengguna|
+| --- |
 
 ## Reference
 Robert, K. (n.d.). perlintro: A brief introduction and overview of Perl. Perldoc Browser. https://perldoc.perl.org/perlintro
