@@ -45,14 +45,14 @@ if ($nilai le "C") {
 }
 
 ## Security and Privacy
-
+tidak ada
 
 ## Technical Summary
 ini gunakan untuk variabel teks, tidsk untuk digunakan untuk angka
 
 
 ## Spesifications
-
+tidak berlaku
 
 ## Compability
 Perl 5
