@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "More complex regular expressions"
 group: "Perl"
 sorts: 8
-terms: "programing"
+terms: "scripting language"
 owner: Ainun Naila Nafhat 
 description: "digunakan pada pola yang tidak hanya berupa karakter"
 ---
