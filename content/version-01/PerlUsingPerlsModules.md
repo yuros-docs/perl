@@ -49,7 +49,7 @@ sub salam {
 Pasang modul hanya dari sumber tepercaya dan perbarui secara berkala. Hati-hati saat menampilkan data dengan Data::Dumper, karena informasi sensitif bisa ikut terlihat.
 
 ## Technical Summary
-Contain of information about tecnical things
+modul berisi kode - kode siap pakai
 
 
 ## Spesifications
