@@ -17,33 +17,39 @@ s/foo/bar/ mengganti kecocokan pertama, dan tambahan g mengganti semuanya. \d+ m
 ## Example
 
 ###  Example 1
+```
 print "Ada empat digit\n" if "tahun 2026" =~ /\d{4}/;
-
+```
 ###  Example 2
+```
 print "Ada vokal\n" if "buku" =~ /[aeiou]/;
-
+```
 ###  Example 3
+```
 print "Cocok\n" if "abc123" =~ /^(abc|xyz)/;
-
+```
 ###  Example 4
+```
 print "Sesuai\n" if "rak 12" =~ /^\w+\s\d+$/;
-
+```
 ###  Example 5
+```
 print "Kosong\n" if "" =~ /^$/;
-
+```
 ## Security and Privacy
 
-Contain of information about security and privacy
+tidak tersedia untuk pembahasan ini 
 
 ## Technical Summary
 Metakarakter harfiah diberi garis miring terbalik.
 
 ## Spesifications
 
-Contain of information about technology spesification
+tidak berlaku untuk pembahasan ini 
 
 ## Compability
-Ini dipakai pada string, file, dan masukan pengguna.
+|Ini dipakai pada string,file, danmasukan pengguna|
+|---|
 
 ## Reference
 Robert, K. (n.d.). perlintro: A brief introduction and overview of Perl. Perldoc Browser. https://perldoc.perl.org/perlintro
