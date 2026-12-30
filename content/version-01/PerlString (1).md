@@ -17,33 +17,38 @@ eq (sama), ne (tidak sama), lt (lebih kecil), gt (lebih besar), le (lebih kecil 
 ## Example
 
 ###  example 1
+```
 my $sandi = "rahasia";
 if ($sandi eq "rahasia") {
     print "Akses diterima\n";
 }
-
+```
 ###  example 2
+```
 my $pengguna = "tamu";
 if ($pengguna ne "admin") {
     print "Anda bukan admin\n";
 }
-
+```
 ###  example 3
+```
 if ("apel" lt "jeruk") {
     print "apel lebih dulu\n";
 }
-
+```
 ###  example 4
+```
 if ("zaitun" gt "kurma") {
     print "zaitun belakangan\n";
 }
-
+```
 ###  example 5
+```
 my $nilai = "B";
 if ($nilai le "C") {
     print "Lulus\n";
 }
-
+```
 ## Security and Privacy
 tidak ada
 
@@ -55,7 +60,8 @@ ini gunakan untuk variabel teks, tidsk untuk digunakan untuk angka
 tidak berlaku
 
 ## Compability
-Perl 5
+|Perl 5|
+|---|
 
 
 ## Reference
