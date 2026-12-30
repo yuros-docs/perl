@@ -33,7 +33,8 @@ sapa("Ahmad");    # Halo, Ahmad
 ```
 ###  example 3
 
-```sub tampil {
+```
+sub tampil {
     my ($judul, $nomor) = @_;
     print "$nomor - $judul\n";
 }
