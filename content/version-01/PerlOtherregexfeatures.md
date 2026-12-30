@@ -17,20 +17,25 @@ u? membuat huruf u opsional, \. berarti titik harfiah, dan (\d\s){3} mengulang k
 ## Example
 
 ###  Example 1
+```
 print "Cocok\n" if "color" =~ /colou?r/;
-
+```
 ###  Example 2
+```
 print "Ada titik\n" if "versi 5.44" =~ /\d\.\d/;
-
+```
 ###  Example 3
+```
 print "Berulang\n" if "1 2 3 " =~ /(\d\s){3}/;
-
+```
 ###  Example 4
+```
 print "Cukup\n" if "buku" =~ /^\w{3,}$/;
-
+```
 ###  Example 5
+```
 print "$1\n" if "  kitab kuning" =~ /(\S+)/;
-
+```
 ## Security and Privacy
 Pola rumit perlu diuji agar tidak meloloskan yang salah
 
@@ -39,10 +44,11 @@ Backreference dan lookahead dapat dipelajari di rujukan lanjutan
 
 ## Spesifications
 
-Contain of information about technology spesification
+tidak berlaku untuk pembahasan ini 
 
 ## Compability
-Bagian dari regex Perl untuk pengolahan teks
+|Bagian dari regex Perl untuk pengolahan teks|
+|---|
 
 ## Reference
 Robert, K. (n.d.). perlintro: A brief introduction and overview of Perl. Perldoc Browser. https://perldoc.perl.org/perlintro
