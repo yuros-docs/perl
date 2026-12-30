@@ -68,7 +68,8 @@ Tanpa return, subrotines mengembalikan nilai ekspresi terakhir yang dijalankan.
 tidak berlaku untuk pembahasan ini 
 
 ## Compability
-tidak ada untuk pembahasan ini
+|tidak ada untuk pembahasan ini|
+|---|
 
 ## Reference
 Robert, K. (n.d.). perlintro: A brief introduction and overview of Perl. Perldoc Browser. https://perldoc.perl.org/perlintro
