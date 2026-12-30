@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-30T13:31:30+07:00.
 title: Safety Net
 group: Perl
 sorts: 3
@@ -36,44 +36,48 @@ Selain mengaktifkan `strict` dan `warnings`, deklarasi tersebut juga mengaktifka
 
 ###  code snipet 1 - Menggunakan `use strict` dan `use warnings`
 Code: 
+```
 > use strict;  
 > use warnings;  
 >  
 > my $name = "Ren";  
 > 
 > print "$name\n";  
-
+```
 Output:
 > Ren
 
 ###  code snipet 2 - Menggunakan Variabel yang Sudah Dideklarasikan
 Code: 
+```
 > use strict;  
 > use warnings;  
 > 
 > my $age = 20;  
 > 
 > print "Age: $age\n";  
-
+```
 Output:
 > Age: 20
 
 
 ###  code snipet 3 - Menghindari Variabel yang Belum Dideklarasikan
 Code:   
+```
 > use strict;  
 > use warnings;  
 > 
 > my $number = 10;  
 > 
 > print "$number\n";  
-
+```
 Output: 
 > 10
 
 
 ###  code snipet 4 - Menggunakan Operasi Matematika
 Code: 
+```
 > use strict;  
 > use warnings;  
 > 
@@ -82,12 +86,13 @@ Code:
 > my $result = $a / $b;  
 > 
 > print "Result: $result\n";  
-
+```
 Output:
 > Result: 3
 
 ###  code snipet 5 - Menggunakan Kondisi dengan Variabel
 Code: 
+```
 > use strict;
 > use warnings;
 > 
@@ -96,7 +101,7 @@ Code:
 > if ($score >= 75) {
 >     print "Passed\n";
 > }
-
+```
 Output: 
 > Passed
 
@@ -119,7 +124,11 @@ Penggunaan `use strict` dan `use warnings` membantu meningkatkan ketelitian kode
 
 
 ## Compability
-`use strict` dan `use warnings` dapat digunakan pada berbagai versi Perl 5. Sementara itu, `use v5.35` memerlukan Perl versi 5.35 atau lebih baru. Program dapat dijalankan pada sistem operasi yang mendukung interpreter Perl.
+| Aspect | Description | 
+| --- | --- |
+| Versi Perl | `use strict` dan `use warnings` dapat digunakan pada berbagai versi Perl 5 |
+| Versi Perl | `use v5.35` memerlukan Perl versi 5.35 atau lebih baru |
+| Sistem Operasi | Program dapat dijalankan pada sistem operasi yang mendukung interpreter Perl |
 
 
 ## Reference
