@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "OO Prel"
 group: "Perl"
 sorts: 12
-terms: "programing"
+terms: "scripting language"
 owner: Ainun Naila Nafhat 
 description: "cara menulis program dengan menyatuka data perintah"
 ---
@@ -50,14 +50,16 @@ my $buku = Buku->new("Tafsir");
 print $buku->judul, "\n";    # Tafsir
 ```
 ###  example 5
-```for my $item (Buku->new("Fikih"), Buku->new("Hadis")) {
+```
+for my $item (Buku->new("Fikih"), Buku->new("Hadis")) {
     print $item->judul, "\n";
 }
+```
 
 ## Security and Privacy
+tidak tersedia untuk pembahasan ini
 ## Technical Summary
 Bagi pemula, OO paling sering digunakan saat memakai modul buatan orang lain
-```
 ## Spesifications
 tidak berlaku pada pembahasan ini 
 ## Compability
