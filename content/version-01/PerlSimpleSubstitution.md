@@ -35,7 +35,7 @@ print "$x\n";
 
 ###  Example 4
 my $x = "kitab   ";
-$x =~ s/\s+$//;
+$x =~ s/s+$//;
 print "[$x]\n";
 
 ###  Example 5
