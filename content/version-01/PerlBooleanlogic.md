@@ -52,7 +52,8 @@ ini hanya dapat digunakan untuk memeriksa syarat kedua jika diperlukan
 Berlaku pada Perl 5.
 
 ## Compability
-Berlaku pada Perl 5.
+|tidak tersedia untuk pembahasan ini|
+|---|
 
 ## Reference
 Robert, K. (n.d.). perlintro: A brief introduction and overview of Perl. Perldoc Browser. https://perldoc.perl.org/perlintro
