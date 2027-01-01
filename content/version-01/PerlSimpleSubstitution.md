@@ -16,47 +16,53 @@ s/foo/bar/ mengganti kecocokan pertama, dan g mengganti semua. \d+ mencocokkan d
 
 ## Example
 
-Conain of example of code
 
 ###  Example 1
+```
 my $x = "foo foo";
 $x =~ s/foo/bar/;
 print "$x\n";
-
+```
 ###  Example 2
+```
 my $x = "foo foo";
 $x =~ s/foo/bar/g;
 print "$x\n";
-
+```
 ###  Example 3
+```
 my $x = "rak 123";
 $x =~ s/\d+//;
 print "$x\n";
-
+```
 ###  Example 4
+```
 my $x = "kitab   ";
 $x =~ s/s+$//;
 print "[$x]\n";
+```
 
 ###  Example 5
+```
 my @kata = ("foo", "food");
 foreach (@kata) {
     s/foo/bar/;
 }
 print "@kata\n";
-
+```
 ## Security and Privacy
-Ini dapat menyamarkan data pribadi, tetapi hasilnya perlu diperiksa.
+Ini dapat 
+menyamarkan data pribadi, tetapi hasilnya perlu diperiksa.
 
 ## Technical Summary
 Tanpa g, hanya kemunculan pertama yang diganti.
 
 ## Spesifications
-
-Contain of information about technology spesification
+tidak berlaku untuk pembahasan ini 
 
 ## Compability
-Dapat digabung dengan pengolahan file.
+|Dapat digabung dengan pengolahan file|
+|---|
 
 ## Reference
 Robert, K. (n.d.). perlintro: A brief introduction and overview of Perl. Perldoc Browser. https://perldoc.perl.org/perlintro
